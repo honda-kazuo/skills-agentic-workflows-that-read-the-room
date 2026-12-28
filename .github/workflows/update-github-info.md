@@ -13,6 +13,8 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
+  fallback-models:
+    - gpt-6-sol
 strict: true
 network:
   allowed:
