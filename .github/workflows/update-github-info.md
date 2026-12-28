@@ -2,6 +2,7 @@
 name: update-github-info
 description: Refresh the GitHub information page from the official GitHub Blog and Changelog.
 intent: Keep Mona's GitHub information page current with practical, official GitHub updates.
+model: gpt-6-luna
 on:
   schedule: daily
   workflow_dispatch:
